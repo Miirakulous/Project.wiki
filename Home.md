@@ -6,7 +6,7 @@ Repository, often interchanged with <strong>Source Control Management</strong> a
 <blockquote>Source control refers to tracking and managing changes to code. This ensures that developers are always working on the right version of source code. </blockquote>
 Source control is vital for various kinds of development from small to large-scale applications, to complicated websites, code snippets, application add-ons, or plug-ins. The major benefit of Source Code Management is that it provides what is called a "repository" of codes that make it easy for multiple people to work on the same project at the same time and it also provides accountability where everyone is responsible for the commitment and rollback of a piece of code.
 
-A repository can either be private or public
+A repository can either be private or public repository
 
 <h2>Public Repository</h2>
 A public repository is a type of repository that shows the entire source code and progress publicly for all to see, duplicate, contribute to, study and fork. 
